@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no" />
+    <meta name="theme-color" content="#1c7ed6" />
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%F0%9F%93%8D%3C/text%3E%3C/svg%3E" />
+    <title>Géo Bruxelles · Liège</title>
+    <script type="module" crossorigin src="./assets/geo-lpm9FZk1.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/geo-Chc_aM-k.css">
+  </head>
+  <body>
+    <div id="map"></div>
+
+    <header id="bar" hidden>
+      <div class="round" id="round"></div>
+      <div class="target" id="target"></div>
+      <div class="hint" id="hint"></div>
+      <div class="photo" id="photo" hidden>
+        <div class="frame" id="frame">
+          <img id="photo-img" alt="Lieu à retrouver" draggable="false" />
+          <div class="loading" id="photo-loading">Chargement de la photo…</div>
+        </div>
+        <div class="tools">
+          <button class="tool" id="zoom-out" aria-label="Dézoomer">−</button>
+          <button class="tool" id="zoom-in" aria-label="Zoomer">+</button>
+          <button class="tool" id="full" aria-label="Plein écran">⛶</button>
+          <button class="tool wide" id="fold">Réduire</button>
+        </div>
+      </div>
+    </header>
+
+    <footer id="actions" hidden>
+      <div class="result" id="result" hidden></div>
+      <button id="validate" disabled>Placer un point sur la carte</button>
+      <button id="next" hidden>Suivant</button>
+    </footer>
+
+    <section class="screen" id="start">
+      <div class="card">
+        <h1>Géo</h1>
+        <p>5 lieux à retrouver. Touchez la carte là où vous pensez qu’ils se trouvent : le jeu montre la vraie position et la distance.</p>
+        <div class="cities" id="cities"></div>
+        <div class="levels">
+          <label class="level"><input type="radio" name="level" value="1" checked /><span><b>Niveau 1</b> Le nom du lieu</span></label>
+          <label class="level"><input type="radio" name="level" value="2" /><span><b>Niveau 2</b> Une photo du lieu, sans le nom</span></label>
+        </div>
+        <p class="small">La carte n’a pas de noms de rues. Au niveau 2, pincez la photo pour zoomer sur les détails.</p>
+        <label class="check"><input type="checkbox" id="hints" checked /> Afficher un indice</label>
+        <button id="play">Jouer</button>
+      </div>
+    </section>
+
+    <section class="screen" id="end" hidden>
+      <div class="card">
+        <h1>Score final</h1>
+        <div class="total" id="total"></div>
+        <ol id="recap"></ol>
+        <button id="again">Rejouer</button>
+      </div>
+    </section>
+
+  </body>
+</html>
